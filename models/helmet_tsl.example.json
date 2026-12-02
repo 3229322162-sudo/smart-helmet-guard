@@ -1,0 +1,361 @@
+{
+  "profile": {
+    "tslVersion": "1.2.0",
+    "productKey": "YOUR_PRODUCT_KEY",
+    "version": "20261022201458797"
+  },
+  "properties": [
+    {
+      "specs": {
+        "unit": "次/min",
+        "min": "40",
+        "max": "250",
+        "step": "1"
+      },
+      "code": "HR",
+      "dataType": "INT",
+      "name": "心率",
+      "subType": "R",
+      "id": 1,
+      "sort": 1,
+      "type": "PROPERTY",
+      "desc": "检测心脏跳动次数"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "SpO2",
+      "dataType": "INT",
+      "name": "血氧",
+      "subType": "R",
+      "id": 2,
+      "sort": 2,
+      "type": "PROPERTY",
+      "desc": "检测人体血液含氧量"
+    },
+    {
+      "specs": {
+        "unit": "摄氏度",
+        "min": "-50",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "Temp",
+      "dataType": "DOUBLE",
+      "name": "温度",
+      "subType": "R",
+      "id": 3,
+      "sort": 3,
+      "type": "PROPERTY",
+      "desc": "天气温度"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "RH",
+      "dataType": "INT",
+      "name": "湿度",
+      "subType": "R",
+      "id": 4,
+      "sort": 4,
+      "type": "PROPERTY",
+      "desc": "空气水分含量"
+    },
+    {
+      "specs": {
+        "unit": "km/min",
+        "min": "0",
+        "max": "100",
+        "step": "0.01"
+      },
+      "code": "pace",
+      "dataType": "DOUBLE",
+      "name": "配速",
+      "subType": "R",
+      "id": 5,
+      "sort": 5,
+      "type": "PROPERTY",
+      "desc": "检测骑行配速"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "ENUM",
+          "name": "夜晚",
+          "value": "0"
+        },
+        {
+          "dataType": "ENUM",
+          "name": "白天",
+          "value": "1"
+        }
+      ],
+      "code": "day_night",
+      "dataType": "ENUM",
+      "name": "白天黑夜状态",
+      "subType": "R",
+      "id": 9,
+      "sort": 13,
+      "type": "PROPERTY",
+      "desc": "0表示夜晚，1表示白天"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "SOS",
+      "dataType": "BOOL",
+      "name": "SOS求救",
+      "subType": "RW",
+      "id": 6,
+      "sort": 14,
+      "type": "PROPERTY",
+      "desc": "用于手动操作SOS系统"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "power_saving",
+      "dataType": "BOOL",
+      "name": "省电模式",
+      "subType": "RW",
+      "id": 15,
+      "sort": 20,
+      "type": "PROPERTY",
+      "desc": "省电模式（将关闭非必要功能）"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "battery",
+      "dataType": "INT",
+      "name": "电量",
+      "subType": "R",
+      "id": 16,
+      "sort": 21,
+      "type": "PROPERTY",
+      "desc": "电量查询"
+    },
+    {
+      "specs": {
+        "unit": "度",
+        "min": "0",
+        "max": "180",
+        "step": "0.0001"
+      },
+      "code": "GPS_j",
+      "dataType": "FLOAT",
+      "name": "经度",
+      "subType": "R",
+      "id": 14,
+      "sort": 25,
+      "type": "PROPERTY",
+      "desc": "GPS"
+    },
+    {
+      "specs": {
+        "unit": "度",
+        "min": "0",
+        "max": "90",
+        "step": "0.0001"
+      },
+      "code": "GPS_W",
+      "dataType": "FLOAT",
+      "name": "纬度",
+      "subType": "R",
+      "id": 18,
+      "sort": 26,
+      "type": "PROPERTY",
+      "desc": "GPS"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "warning",
+      "dataType": "BOOL",
+      "name": "后方来车预警",
+      "subType": "RW",
+      "id": 19,
+      "sort": 27,
+      "type": "PROPERTY",
+      "desc": "后方来车预警"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "crash_sensitivity",
+      "dataType": "INT",
+      "name": "碰撞检测灵敏度",
+      "subType": "RW",
+      "id": 7,
+      "sort": 28,
+      "type": "PROPERTY",
+      "desc": "0禁用；1至100数值越大越灵敏，100不直接触发SOS"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "camera_battery",
+      "dataType": "INT",
+      "name": "行车记录仪电量",
+      "subType": "R",
+      "id": 8,
+      "sort": 29,
+      "type": "PROPERTY",
+      "desc": "行车记录仪电池剩余电量，采样和电量曲线有效时上报"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "left_turn",
+      "dataType": "BOOL",
+      "name": "左转灯",
+      "subType": "RW",
+      "id": 10,
+      "sort": 30,
+      "type": "PROPERTY",
+      "desc": "左转灯开关，开启时切换到左转模式"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "right_turn",
+      "dataType": "BOOL",
+      "name": "右转灯",
+      "subType": "RW",
+      "id": 11,
+      "sort": 31,
+      "type": "PROPERTY",
+      "desc": "右转灯开关，开启时切换到右转模式"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "double_flash",
+      "dataType": "BOOL",
+      "name": "双闪警示灯",
+      "subType": "RW",
+      "id": 12,
+      "sort": 32,
+      "type": "PROPERTY",
+      "desc": "双闪警示灯开关"
+    },
+    {
+      "specs": {
+        "unit": "%",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      "code": "fall_sensitivity",
+      "dataType": "INT",
+      "name": "摔倒检测灵敏度",
+      "subType": "RW",
+      "id": 13,
+      "sort": 33,
+      "type": "PROPERTY",
+      "desc": "0禁用；1至100数值越大越灵敏，100不直接触发SOS"
+    },
+    {
+      "specs": [
+        {
+          "dataType": "BOOL",
+          "name": "开",
+          "value": "true"
+        },
+        {
+          "dataType": "BOOL",
+          "name": "关",
+          "value": "false"
+        }
+      ],
+      "code": "reflector",
+      "dataType": "BOOL",
+      "name": "反光灯",
+      "subType": "RW",
+      "id": 17,
+      "sort": 34,
+      "type": "PROPERTY",
+      "desc": "反光灯模式开关；实际灯效受昼夜状态及更高优先级告警影响"
+    }
+  ]
+}

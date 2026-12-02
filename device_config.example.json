@@ -1,0 +1,13 @@
+{
+  "product_key": "",
+  "product_secret": "",
+  "device_key": "",
+  "emergency_number": "",
+  "server": "",
+  "cloud_enabled": false,
+  "cloud_tls": true,
+  "tls_server_verified": false,
+  "allow_plaintext": false,
+  "gnss_coordinate_system": "WGS84",
+  "history_enabled": true
+}

@@ -1,0 +1,11 @@
+device_config.json
+*.mpy
+__pycache__/
+*.pyc
+crash_cfg.json*
+crash.log*
+hardware_config.json
+hardware_config.json.*
+*.zip
+*.bak*
+dist/
